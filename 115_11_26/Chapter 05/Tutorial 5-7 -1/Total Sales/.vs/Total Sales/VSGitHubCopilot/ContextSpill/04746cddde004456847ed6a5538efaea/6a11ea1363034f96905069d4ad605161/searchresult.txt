@@ -1,0 +1,374 @@
+﻿18 matches found: 
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_11_19\115_1_C_Sharp_Tutorial-main (1)\115_1_C_Sharp_Tutorial-main\練習題\校園器材借用費試算\EquipmentRental\RentalForm.cs>
+    // Lines 7 to 11
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_11_05\Tutorial 4-1-2\Test Score Average\Form1.cs>
+    // Lines 7 to 11
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_08\Tutorial2_5\Tutorial2_5\Program.cs>
+    File: `115_10_08/Tutorial2_5/Tutorial2_5/Program.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Tutorial2_5
+{
+    internal static class Program
+    {
+        /// <summary>
+        /// 應用程式的主要進入點。
+        /// </summary>
+        [STAThread]
+        static void Main()
+        {
+            Application.EnableVisualStyles();
+            Application.SetCompatibleTextRenderingDefault(false);
+            Application.Run(new Form1());
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_08\Tutorial2_4\Tutorial2_4\Program.cs>
+    File: `115_10_08/Tutorial2_4/Tutorial2_4/Program.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Tutorial2_4
+{
+    internal static class Program
+    {
+        /// <summary>
+        /// 應用程式的主要進入點。
+        /// </summary>
+        [STAThread]
+        static void Main()
+        {
+            Application.EnableVisualStyles();
+            Application.SetCompatibleTextRenderingDefault(false);
+            Application.Run(new Form1());
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_29\Tutorial 4-1\Test Score Average\Form1.cs>
+    // Lines 7 to 11
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\115_1_C_Sharp_Tutorial-main\Chapter 4\Tutorial 4-1\Test Score Average\Properties\AssemblyInfo.cs>
+    File: `..._1_C_Sharp_Tutorial-main/115_1_C_Sharp_Tutorial-main/Chapter 4/Tutorial 4-1/Test Score Average/Properties/AssemblyInfo.cs`
+```c#
+/*...*/using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+// General Information about an assembly is controlled through the following 
+// set of attributes. Change these attribute values to modify the information
+// associated with an assembly.
+[assembly: AssemblyTitle("Test Score Average")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("Toshiba")]
+[assembly: AssemblyProduct("Test Score Average")]
+[assembly: AssemblyCopyright("Copyright © Toshiba 2010")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+
+// Setting ComVisible to false makes the types in this assembly not visible 
+// to COM components.  If you need to access a type in this assembly from 
+// COM, set the ComVisible attribute to true on that type.
+[assembly: ComVisible(false)]
+
+// The following GUID is for the ID of the typelib if this project is exposed to COM
+[assembly: Guid("c9348083-8561-4b1d-b6bd-884555187a4c")]
+/*...*/
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_11_19\115_1_C_Sharp_Tutorial-main (1)\115_1_C_Sharp_Tutorial-main\Chapter 4\Tutorial 4-1\Test Score Average\Properties\AssemblyInfo.cs>
+    File: `...C_Sharp_Tutorial-main (1)/115_1_C_Sharp_Tutorial-main/Chapter 4/Tutorial 4-1/Test Score Average/Properties/AssemblyInfo.cs`
+```c#
+/*...*/using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+// General Information about an assembly is controlled through the following 
+// set of attributes. Change these attribute values to modify the information
+// associated with an assembly.
+[assembly: AssemblyTitle("Test Score Average")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("Toshiba")]
+[assembly: AssemblyProduct("Test Score Average")]
+[assembly: AssemblyCopyright("Copyright © Toshiba 2010")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+
+// Setting ComVisible to false makes the types in this assembly not visible 
+// to COM components.  If you need to access a type in this assembly from 
+// COM, set the ComVisible attribute to true on that type.
+[assembly: ComVisible(false)]
+
+// The following GUID is for the ID of the typelib if this project is exposed to COM
+[assembly: Guid("c9348083-8561-4b1d-b6bd-884555187a4c")]
+/*...*/
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_11_19\115_1_C_Sharp_Tutorial-main (1)\115_1_C_Sharp_Tutorial-main\Chapter 05\Tutorial 5-2\Ending Balance\Ending Balance\Properties\AssemblyInfo.cs>
+    File: `...torial-main (1)/115_1_C_Sharp_Tutorial-main/Chapter 05/Tutorial 5-2/Ending Balance/Ending Balance/Properties/AssemblyInfo.cs`
+```c#
+/*...*/using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+// General Information about an assembly is controlled through the following 
+// set of attributes. Change these attribute values to modify the information
+// associated with an assembly.
+[assembly: AssemblyTitle("Ending Balance")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("Toshiba")]
+[assembly: AssemblyProduct("Ending Balance")]
+[assembly: AssemblyCopyright("Copyright © Toshiba 2010")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+
+// Setting ComVisible to false makes the types in this assembly not visible 
+// to COM components.  If you need to access a type in this assembly from 
+// COM, set the ComVisible attribute to true on that type.
+[assembly: ComVisible(false)]
+
+// The following GUID is for the ID of the typelib if this project is exposed to COM
+[assembly: Guid("2187ca38-ac6a-4c18-81e8-047d6a6f9fc0")]
+/*...*/
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_29\Tutorial 4-1\Test Score Average\Properties\AssemblyInfo.cs>
+    // Lines 27 to 36
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_11_19\115_1_C_Sharp_Tutorial-main (1)\115_1_C_Sharp_Tutorial-main\Chapter 05\Tutorial 5-1\Ending Balance\Ending Balance\Properties\AssemblyInfo.cs>
+    File: `...torial-main (1)/115_1_C_Sharp_Tutorial-main/Chapter 05/Tutorial 5-1/Ending Balance/Ending Balance/Properties/AssemblyInfo.cs`
+```c#
+/*...*/using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+// General Information about an assembly is controlled through the following 
+// set of attributes. Change these attribute values to modify the information
+// associated with an assembly.
+[assembly: AssemblyTitle("Ending Balance")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("Toshiba")]
+[assembly: AssemblyProduct("Ending Balance")]
+[assembly: AssemblyCopyright("Copyright © Toshiba 2010")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+
+// Setting ComVisible to false makes the types in this assembly not visible 
+// to COM components.  If you need to access a type in this assembly from 
+// COM, set the ComVisible attribute to true on that type.
+[assembly: ComVisible(false)]
+
+// The following GUID is for the ID of the typelib if this project is exposed to COM
+[assembly: Guid("2187ca38-ac6a-4c18-81e8-047d6a6f9fc0")]
+/*...*/
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_11_05\Tutorial 4-1-2\Test Score Average\Properties\AssemblyInfo.cs>
+    // Lines 26 to 36
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_11_05\Tutorial 4-1-2\Test Score Average\Properties\AssemblyInfo.cs>
+    File: `115_11_05/Tutorial 4-1-2/Test Score Average/Properties/AssemblyInfo.cs`
+```c#
+/*...*/using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+// General Information about an assembly is controlled through the following 
+// set of attributes. Change these attribute values to modify the information
+// associated with an assembly.
+[assembly: AssemblyTitle("Test Score Average")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("Toshiba")]
+[assembly: AssemblyProduct("Test Score Average")]
+[assembly: AssemblyCopyright("Copyright © Toshiba 2010")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+
+// Setting ComVisible to false makes the types in this assembly not visible 
+// to COM components.  If you need to access a type in this assembly from 
+// COM, set the ComVisible attribute to true on that type.
+[assembly: ComVisible(false)]
+
+// The following GUID is for the ID of the typelib if this project is exposed to COM
+[assembly: Guid("c9348083-8561-4b1d-b6bd-884555187a4c")]
+
+// Version information for an assembly consists of the following four values:
+//
+/*...*/
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_15\Tutorial 3-1\Birth Date String\Birth Date String\Properties\AssemblyInfo.cs>
+    File: `115_10_15/Tutorial 3-1/Birth Date String/Birth Date String/Properties/AssemblyInfo.cs`
+```c#
+/*...*/using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+// General Information about an assembly is controlled through the following 
+// set of attributes. Change these attribute values to modify the information
+// associated with an assembly.
+[assembly: AssemblyTitle("Birth Date String")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("Microsoft")]
+[assembly: AssemblyProduct("Birth Date String")]
+[assembly: AssemblyCopyright("Copyright © Microsoft 2010")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+
+// Setting ComVisible to false makes the types in this assembly not visible 
+// to COM components.  If you need to access a type in this assembly from 
+// COM, set the ComVisible attribute to true on that type.
+[assembly: ComVisible(false)]
+
+// The following GUID is for the ID of the typelib if this project is exposed to COM
+[assembly: Guid("d57bac98-29fc-48c5-96b4-1c310094bfb9")]
+
+// Version information for an assembly consists of the following four values:
+//
+/*...*/
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_15\Tutorial 3-1\Birth Date String\Birth Date String\Properties\AssemblyInfo.cs>
+    File: `115_10_15/Tutorial 3-1/Birth Date String/Birth Date String/Properties/AssemblyInfo.cs`
+```c#
+/*...*/using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+// General Information about an assembly is controlled through the following 
+// set of attributes. Change these attribute values to modify the information
+// associated with an assembly.
+[assembly: AssemblyTitle("Birth Date String")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("Microsoft")]
+[assembly: AssemblyProduct("Birth Date String")]
+[assembly: AssemblyCopyright("Copyright © Microsoft 2010")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+
+// Setting ComVisible to false makes the types in this assembly not visible 
+// to COM components.  If you need to access a type in this assembly from 
+// COM, set the ComVisible attribute to true on that type.
+[assembly: ComVisible(false)]
+
+// The following GUID is for the ID of the typelib if this project is exposed to COM
+[assembly: Guid("d57bac98-29fc-48c5-96b4-1c310094bfb9")]
+
+// Version information for an assembly consists of the following four values:
+//
+/*...*/
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\115_1_C_Sharp_Tutorial-main\Chapter 4\Tutorial 4-3\Loan Qualifier\Properties\AssemblyInfo.cs>
+    File: `...1_C_Sharp_Tutorial-main/115_1_C_Sharp_Tutorial-main/Chapter 4/Tutorial 4-3/Loan Qualifier/Properties/AssemblyInfo.cs`
+```c#
+/*...*/using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+// General Information about an assembly is controlled through the following 
+// set of attributes. Change these attribute values to modify the information
+// associated with an assembly.
+[assembly: AssemblyTitle("Loan Qualifier")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("Microsoft")]
+[assembly: AssemblyProduct("Loan Qualifier")]
+[assembly: AssemblyCopyright("Copyright © Microsoft 2010")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+
+// Setting ComVisible to false makes the types in this assembly not visible 
+// to COM components.  If you need to access a type in this assembly from 
+// COM, set the ComVisible attribute to true on that type.
+[assembly: ComVisible(false)]
+
+// The following GUID is for the ID of the typelib if this project is exposed to COM
+[assembly: Guid("19525a52-54f9-4593-91c7-05a349eeb9f0")]
+/*...*/
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\115_1_C_Sharp_Tutorial-main\Chapter 4\Tutorial 4-3\Loan Qualifier\Properties\AssemblyInfo.cs>
+    File: `...1_C_Sharp_Tutorial-main/115_1_C_Sharp_Tutorial-main/Chapter 4/Tutorial 4-3/Loan Qualifier/Properties/AssemblyInfo.cs`
+```c#
+/*...*/using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+// General Information about an assembly is controlled through the following 
+// set of attributes. Change these attribute values to modify the information
+// associated with an assembly.
+[assembly: AssemblyTitle("Loan Qualifier")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("Microsoft")]
+[assembly: AssemblyProduct("Loan Qualifier")]
+[assembly: AssemblyCopyright("Copyright © Microsoft 2010")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+
+// Setting ComVisible to false makes the types in this assembly not visible 
+// to COM components.  If you need to access a type in this assembly from 
+// COM, set the ComVisible attribute to true on that type.
+[assembly: ComVisible(false)]
+
+// The following GUID is for the ID of the typelib if this project is exposed to COM
+[assembly: Guid("19525a52-54f9-4593-91c7-05a349eeb9f0")]
+/*...*/
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\115_1_C_Sharp_Tutorial-main\Chapter3\Tutorial 3-4\Test Average\Test Average\Properties\AssemblyInfo.cs>
+    File: `..._1_C_Sharp_Tutorial-main/115_1_C_Sharp_Tutorial-main/Chapter3/Tutorial 3-4/Test Average/Test Average/Properties/AssemblyInfo.cs`
+```c#
+/*...*/using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+// General Information about an assembly is controlled through the following 
+// set of attributes. Change these attribute values to modify the information
+// associated with an assembly.
+[assembly: AssemblyTitle("Test Average")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("Microsoft")]
+[assembly: AssemblyProduct("Test Average")]
+[assembly: AssemblyCopyright("Copyright © Microsoft 2010")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+
+// Setting ComVisible to false makes the types in this assembly not visible 
+// to COM components.  If you need to access a type in this assembly from 
+// COM, set the ComVisible attribute to true on that type.
+[assembly: ComVisible(false)]
+
+// The following GUID is for the ID of the typelib if this project is exposed to COM
+[assembly: Guid("c89a6e28-2a0a-4677-8775-bf551eb10d06")]
+/*...*/
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_11_19\115_1_C_Sharp_Tutorial-main (1)\115_1_C_Sharp_Tutorial-main\練習題\校園器材借用費試算\實作題說明.md>
+    // Lines 44 to 46
+</match>

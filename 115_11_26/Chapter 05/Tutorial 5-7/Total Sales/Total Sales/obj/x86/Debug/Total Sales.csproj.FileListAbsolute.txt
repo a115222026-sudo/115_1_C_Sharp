@@ -1,0 +1,10 @@
+C:\Users\m303\Desktop\115_1_C_Sharp\115_11_26\Chapter 05\Tutorial 5-7\Total Sales\Total Sales\obj\x86\Debug\Total Sales.csproj.AssemblyReference.cache
+C:\Users\m303\Desktop\115_1_C_Sharp\115_11_26\Chapter 05\Tutorial 5-7\Total Sales\Total Sales\obj\x86\Debug\Total_Sales.Form1.resources
+C:\Users\m303\Desktop\115_1_C_Sharp\115_11_26\Chapter 05\Tutorial 5-7\Total Sales\Total Sales\obj\x86\Debug\Total_Sales.Properties.Resources.resources
+C:\Users\m303\Desktop\115_1_C_Sharp\115_11_26\Chapter 05\Tutorial 5-7\Total Sales\Total Sales\obj\x86\Debug\Total Sales.csproj.GenerateResource.cache
+C:\Users\m303\Desktop\115_1_C_Sharp\115_11_26\Chapter 05\Tutorial 5-7\Total Sales\Total Sales\obj\x86\Debug\Total Sales.csproj.CoreCompileInputs.cache
+C:\Users\m303\Desktop\115_1_C_Sharp\115_11_26\Chapter 05\Tutorial 5-7\Total Sales\Total Sales\bin\Debug\Total Sales.exe.config
+C:\Users\m303\Desktop\115_1_C_Sharp\115_11_26\Chapter 05\Tutorial 5-7\Total Sales\Total Sales\bin\Debug\Total Sales.exe
+C:\Users\m303\Desktop\115_1_C_Sharp\115_11_26\Chapter 05\Tutorial 5-7\Total Sales\Total Sales\bin\Debug\Total Sales.pdb
+C:\Users\m303\Desktop\115_1_C_Sharp\115_11_26\Chapter 05\Tutorial 5-7\Total Sales\Total Sales\obj\x86\Debug\Total Sales.exe
+C:\Users\m303\Desktop\115_1_C_Sharp\115_11_26\Chapter 05\Tutorial 5-7\Total Sales\Total Sales\obj\x86\Debug\Total Sales.pdb

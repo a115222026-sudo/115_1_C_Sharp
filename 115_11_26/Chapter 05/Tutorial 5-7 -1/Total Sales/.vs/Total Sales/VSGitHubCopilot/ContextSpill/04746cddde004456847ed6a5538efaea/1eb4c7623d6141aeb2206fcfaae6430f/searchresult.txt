@@ -1,0 +1,502 @@
+﻿25 matches found: 
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_29\Tutorial 4-1\Test Score Average\Properties\AssemblyInfo.cs>
+    // Lines 27 to 36
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_15\Tutorial 3-1\Birth Date String\Birth Date String\Properties\AssemblyInfo.cs>
+    // Lines 26 to 36
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_08\Chap3\Tutorial 3-1\Birth Date String\Birth Date String\Properties\AssemblyInfo.cs>
+    // Lines 24 to 36
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_08\Chap3\Tutorial 3-5\Change Counter\Change Counter\Properties\AssemblyInfo.cs>
+    // Lines 26 to 36
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_11_05\Tutorial 4-1-2\Test Score Average\Properties\AssemblyInfo.cs>
+    // Lines 26 to 36
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_08\Chap3\Tutorial 3-3\Sale Price Calculator\Sale Price Calculator\Program.cs>
+    File: `115_10_08/Chap3/Tutorial 3-3/Sale Price Calculator/Sale Price Calculator/Program.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Windows.Forms;
+
+namespace Sale_Price_Calculator
+{
+    static class Program
+    {
+        /// <summary>
+        /// The main entry point for the application.
+        /// </summary>
+        [STAThread]
+        static void Main()
+        {
+            Application.EnableVisualStyles();
+            Application.SetCompatibleTextRenderingDefault(false);
+            Application.Run(new Form1());
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_08\Chap3\Tutorial 3-3\Sale Price Calculator\Sale Price Calculator\obj\x86\Debug\Sale Price Calculator.csproj.FileListAbsolute.txt>
+    // Lines 24 to 26
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_08\Chap3\Tutorial 3-3\Sale Price Calculator\Sale Price Calculator\obj\x86\Debug\Sale Price Calculator.csproj.FileListAbsolute.txt>
+    // Lines 20 to 24
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_08\Chap3\Tutorial 3-3\Sale Price Calculator\Sale Price Calculator\Form1.cs>
+    File: `115_10_08/Chap3/Tutorial 3-3/Sale Price Calculator/Sale Price Calculator/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Sale_Price_Calculator
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void calculateButton_Click(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // Close the form.
+            this.Close();
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_08\Chap3\Tutorial 3-3\Sale Price Calculator\Sale Price Calculator\Form1.cs>
+    File: `115_10_08/Chap3/Tutorial 3-3/Sale Price Calculator/Sale Price Calculator/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Sale_Price_Calculator
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void calculateButton_Click(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // Close the form.
+            this.Close();
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\115_1_C_Sharp_Tutorial-main\Chapter3\Tutorial 3-3\Sale Price Calculator\Sale Price Calculator\Program.cs>
+    File: `...1_C_Sharp_Tutorial-main/115_1_C_Sharp_Tutorial-main/Chapter3/Tutorial 3-3/Sale Price Calculator/Sale Price Calculator/Program.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Windows.Forms;
+
+namespace Sale_Price_Calculator
+{
+    static class Program
+    {
+        /// <summary>
+        /// The main entry point for the application.
+        /// </summary>
+        [STAThread]
+        static void Main()
+        {
+            Application.EnableVisualStyles();
+            Application.SetCompatibleTextRenderingDefault(false);
+            Application.Run(new Form1());
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_29\Tutorial 4-1\Test Score Average\Program.cs>
+    File: `115_10_29/Tutorial 4-1/Test Score Average/Program.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Windows.Forms;
+
+namespace Test_Score_Average
+{
+    static class Program
+    {
+        /// <summary>
+        /// The main entry point for the application.
+        /// </summary>
+        [STAThread]
+        static void Main()
+        {
+            Application.EnableVisualStyles();
+            Application.SetCompatibleTextRenderingDefault(false);
+            Application.Run(new Form1());
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_29\Tutorial 4-1\Test Score Average\Program.cs>
+    File: `115_10_29/Tutorial 4-1/Test Score Average/Program.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Windows.Forms;
+
+namespace Test_Score_Average
+{
+    static class Program
+    {
+        /// <summary>
+        /// The main entry point for the application.
+        /// </summary>
+        [STAThread]
+        static void Main()
+        {
+            Application.EnableVisualStyles();
+            Application.SetCompatibleTextRenderingDefault(false);
+            Application.Run(new Form1());
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\115_1_C_Sharp_Tutorial-main\Chapter3\Tutorial 3-4\Test Average\Test Average\Program.cs>
+    File: `115_1_C_Sharp_Tutorial-main/115_1_C_Sharp_Tutorial-main/Chapter3/Tutorial 3-4/Test Average/Test Average/Program.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Windows.Forms;
+
+namespace Test_Average
+{
+    static class Program
+    {
+        /// <summary>
+        /// The main entry point for the application.
+        /// </summary>
+        [STAThread]
+        static void Main()
+        {
+            Application.EnableVisualStyles();
+            Application.SetCompatibleTextRenderingDefault(false);
+            Application.Run(new Form1());
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_11_19\115_1_C_Sharp_Tutorial-main (1)\115_1_C_Sharp_Tutorial-main\Chapter 4\Tutorial 4-1\Test Score Average\Program.cs>
+    File: `...5_1_C_Sharp_Tutorial-main (1)/115_1_C_Sharp_Tutorial-main/Chapter 4/Tutorial 4-1/Test Score Average/Program.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Windows.Forms;
+
+namespace Test_Score_Average
+{
+    static class Program
+    {
+        /// <summary>
+        /// The main entry point for the application.
+        /// </summary>
+        [STAThread]
+        static void Main()
+        {
+            Application.EnableVisualStyles();
+            Application.SetCompatibleTextRenderingDefault(false);
+            Application.Run(new Form1());
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_11_19\115_1_C_Sharp_Tutorial-main (1)\115_1_C_Sharp_Tutorial-main\Chapter 4\Tutorial 4-1\Test Score Average\Program.cs>
+    File: `...5_1_C_Sharp_Tutorial-main (1)/115_1_C_Sharp_Tutorial-main/Chapter 4/Tutorial 4-1/Test Score Average/Program.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Windows.Forms;
+
+namespace Test_Score_Average
+{
+    static class Program
+    {
+        /// <summary>
+        /// The main entry point for the application.
+        /// </summary>
+        [STAThread]
+        static void Main()
+        {
+            Application.EnableVisualStyles();
+            Application.SetCompatibleTextRenderingDefault(false);
+            Application.Run(new Form1());
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_11_19\115_1_C_Sharp_Tutorial-main (1)\115_1_C_Sharp_Tutorial-main\Chapter3\Tutorial 3-4\Test Average\Test Average\Program.cs>
+    File: `...5_1_C_Sharp_Tutorial-main (1)/115_1_C_Sharp_Tutorial-main/Chapter3/Tutorial 3-4/Test Average/Test Average/Program.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Windows.Forms;
+
+namespace Test_Average
+{
+    static class Program
+    {
+        /// <summary>
+        /// The main entry point for the application.
+        /// </summary>
+        [STAThread]
+        static void Main()
+        {
+            Application.EnableVisualStyles();
+            Application.SetCompatibleTextRenderingDefault(false);
+            Application.Run(new Form1());
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\115_1_C_Sharp_Tutorial-main\Chapter 4\Tutorial 4-4\Fuel Economy with TryParse\Program.cs>
+    File: `..._1_C_Sharp_Tutorial-main/115_1_C_Sharp_Tutorial-main/Chapter 4/Tutorial 4-4/Fuel Economy with TryParse/Program.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Windows.Forms;
+
+namespace Fuel_Economy_with_TryParse
+{
+    static class Program
+    {
+        /// <summary>
+        /// The main entry point for the application.
+        /// </summary>
+        [STAThread]
+        static void Main()
+        {
+            Application.EnableVisualStyles();
+            Application.SetCompatibleTextRenderingDefault(false);
+            Application.Run(new Form1());
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_11_05\Tutorial 4-1-2\Test Score Average\Program.cs>
+    File: `115_11_05/Tutorial 4-1-2/Test Score Average/Program.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Windows.Forms;
+
+namespace Test_Score_Average
+{
+    static class Program
+    {
+        /// <summary>
+        /// The main entry point for the application.
+        /// </summary>
+        [STAThread]
+        static void Main()
+        {
+            Application.EnableVisualStyles();
+            Application.SetCompatibleTextRenderingDefault(false);
+            Application.Run(new Form1());
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_08\Chap3\Tutorial 3-4\Test Average\Test Average\Program.cs>
+    File: `115_10_08/Chap3/Tutorial 3-4/Test Average/Test Average/Program.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Windows.Forms;
+
+namespace Test_Average
+{
+    static class Program
+    {
+        /// <summary>
+        /// The main entry point for the application.
+        /// </summary>
+        [STAThread]
+        static void Main()
+        {
+            Application.EnableVisualStyles();
+            Application.SetCompatibleTextRenderingDefault(false);
+            Application.Run(new Form1());
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_08\Tutorial2_5\Tutorial2_5\Program.cs>
+    File: `115_10_08/Tutorial2_5/Tutorial2_5/Program.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Tutorial2_5
+{
+    internal static class Program
+    {
+        /// <summary>
+        /// 應用程式的主要進入點。
+        /// </summary>
+        [STAThread]
+        static void Main()
+        {
+            Application.EnableVisualStyles();
+            Application.SetCompatibleTextRenderingDefault(false);
+            Application.Run(new Form1());
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_29\Tutorial 4-1\Test Score Average\Form1.cs>
+    // Lines 7 to 66
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_11_05\Tutorial 4-1-2\Test Score Average\Form1.cs>
+    // Lines 7 to 66
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\115_1_C_Sharp_Tutorial-main\Chapter 05\Tutorial 5-7\Total Sales\Total Sales\Form1.cs>
+    File: `..._1_C_Sharp_Tutorial-main/115_1_C_Sharp_Tutorial-main/Chapter 05/Tutorial 5-7/Total Sales/Total Sales/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using System.IO;
+
+namespace Total_Sales
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void calculateButton_Click(object sender, EventArgs e)
+        {
+            // 計算按鈕點擊事件處理
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // 關閉表單
+            this.Close();
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\115_1_C_Sharp_Tutorial-main\Chapter3\Tutorial 3-3\Sale Price Calculator\Sale Price Calculator\Form1.cs>
+    File: `...1_C_Sharp_Tutorial-main/115_1_C_Sharp_Tutorial-main/Chapter3/Tutorial 3-3/Sale Price Calculator/Sale Price Calculator/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Sale_Price_Calculator
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void calculateButton_Click(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // Close the form.
+            this.Close();
+        }
+    }
+}
+
+```
+</match>

@@ -1,0 +1,10 @@
+C:\Users\m303\Desktop\115_1_C_Sharp\115_11_26\Chapter 05\Tutorial 5-3\Speed Converter\Speed Converter\obj\x86\Debug\Speed Converter.csproj.AssemblyReference.cache
+C:\Users\m303\Desktop\115_1_C_Sharp\115_11_26\Chapter 05\Tutorial 5-3\Speed Converter\Speed Converter\obj\x86\Debug\Speed_Converter.Form1.resources
+C:\Users\m303\Desktop\115_1_C_Sharp\115_11_26\Chapter 05\Tutorial 5-3\Speed Converter\Speed Converter\obj\x86\Debug\Speed_Converter.Properties.Resources.resources
+C:\Users\m303\Desktop\115_1_C_Sharp\115_11_26\Chapter 05\Tutorial 5-3\Speed Converter\Speed Converter\obj\x86\Debug\Speed Converter.csproj.GenerateResource.cache
+C:\Users\m303\Desktop\115_1_C_Sharp\115_11_26\Chapter 05\Tutorial 5-3\Speed Converter\Speed Converter\obj\x86\Debug\Speed Converter.csproj.CoreCompileInputs.cache
+C:\Users\m303\Desktop\115_1_C_Sharp\115_11_26\Chapter 05\Tutorial 5-3\Speed Converter\Speed Converter\bin\Debug\Speed Converter.exe.config
+C:\Users\m303\Desktop\115_1_C_Sharp\115_11_26\Chapter 05\Tutorial 5-3\Speed Converter\Speed Converter\bin\Debug\Speed Converter.exe
+C:\Users\m303\Desktop\115_1_C_Sharp\115_11_26\Chapter 05\Tutorial 5-3\Speed Converter\Speed Converter\bin\Debug\Speed Converter.pdb
+C:\Users\m303\Desktop\115_1_C_Sharp\115_11_26\Chapter 05\Tutorial 5-3\Speed Converter\Speed Converter\obj\x86\Debug\Speed Converter.exe
+C:\Users\m303\Desktop\115_1_C_Sharp\115_11_26\Chapter 05\Tutorial 5-3\Speed Converter\Speed Converter\obj\x86\Debug\Speed Converter.pdb
