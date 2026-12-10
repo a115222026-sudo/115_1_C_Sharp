@@ -1,0 +1,397 @@
+﻿10 matches found: 
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_11_19\115_1_C_Sharp_Tutorial-main (1)\115_1_C_Sharp_Tutorial-main\Chapter 05\Tutorial 5-4\Friend File\Friend File\Form1.cs>
+    File: `...C_Sharp_Tutorial-main (1)/115_1_C_Sharp_Tutorial-main/Chapter 05/Tutorial 5-4/Friend File/Friend File/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using System.IO;
+
+namespace Friend_File
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void writeNameButton_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // 關閉表單。
+            this.Close();
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_11_19\115_1_C_Sharp_Tutorial-main (1)\115_1_C_Sharp_Tutorial-main\Chapter 05\Tutorial 5-4\Friend File\Friend File\Form1.cs>
+    File: `...C_Sharp_Tutorial-main (1)/115_1_C_Sharp_Tutorial-main/Chapter 05/Tutorial 5-4/Friend File/Friend File/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using System.IO;
+
+namespace Friend_File
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void writeNameButton_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // 關閉表單。
+            this.Close();
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\115_1_C_Sharp_Tutorial-main\Chapter 05\Tutorial 5-4\Friend File\Friend File\Form1.cs>
+    File: `..._1_C_Sharp_Tutorial-main/115_1_C_Sharp_Tutorial-main/Chapter 05/Tutorial 5-4/Friend File/Friend File/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using System.IO;
+
+namespace Friend_File
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void writeNameButton_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // 關閉表單。
+            this.Close();
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\115_1_C_Sharp_Tutorial-main\Chapter 05\Tutorial 5-4\Friend File\Friend File\Form1.cs>
+    File: `..._1_C_Sharp_Tutorial-main/115_1_C_Sharp_Tutorial-main/Chapter 05/Tutorial 5-4/Friend File/Friend File/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using System.IO;
+
+namespace Friend_File
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void writeNameButton_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // 關閉表單。
+            this.Close();
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\115_1_C_Sharp_Tutorial-main\Chapter 05\Tutorial 5-5\Friend File\Friend File\Form1.cs>
+    File: `..._1_C_Sharp_Tutorial-main/115_1_C_Sharp_Tutorial-main/Chapter 05/Tutorial 5-5/Friend File/Friend File/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using System.IO;
+
+namespace Friend_File
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void writeNameButton_Click(object sender, EventArgs e)
+        {
+            // 這裡是寫入名字的按鈕點擊事件處理程式
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // 關閉表單
+            this.Close();
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\115_1_C_Sharp_Tutorial-main\Chapter 05\Tutorial 5-5\Friend File\Friend File\Form1.cs>
+    File: `..._1_C_Sharp_Tutorial-main/115_1_C_Sharp_Tutorial-main/Chapter 05/Tutorial 5-5/Friend File/Friend File/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using System.IO;
+
+namespace Friend_File
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void writeNameButton_Click(object sender, EventArgs e)
+        {
+            // 這裡是寫入名字的按鈕點擊事件處理程式
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // 關閉表單
+            this.Close();
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_11_26\Chapter 05\Tutorial 5-4\Friend File\Friend File\Form1.cs>
+    File: `115_11_26/Chapter 05/Tutorial 5-4/Friend File/Friend File/Form1.cs`
+```c#
+/*...*/using System;
+using System.IO;
+using System.Windows.Forms;
+
+namespace Friend_File
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void writeNameButton_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                StreamWriter outputFile = File.CreateText("Friend.txt");
+                {
+                   //outputFile.CreateText(nameTextBox.Text);
+                   outputFile=File.AppendText(@"C:\\Users\\m303\\DesktopFriend.txt"); 
+                    outputFile.WriteLine(nameTextBox.Text);
+                    outputFile.Close(); 
+                }
+
+                MessageBox.Show("姓名已寫入 Friend.txt 檔案。");
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("發生錯誤: " + ex.Message);
+            }
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // 關閉表單。
+            Close();
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_11_26\Chapter 05\Tutorial 5-4\Friend File\Friend File\Form1.cs>
+    File: `115_11_26/Chapter 05/Tutorial 5-4/Friend File/Friend File/Form1.cs`
+```c#
+/*...*/using System;
+using System.IO;
+using System.Windows.Forms;
+
+namespace Friend_File
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void writeNameButton_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                StreamWriter outputFile = File.CreateText("Friend.txt");
+                {
+                   //outputFile.CreateText(nameTextBox.Text);
+                   outputFile=File.AppendText(@"C:\\Users\\m303\\DesktopFriend.txt"); 
+                    outputFile.WriteLine(nameTextBox.Text);
+                    outputFile.Close(); 
+                }
+
+                MessageBox.Show("姓名已寫入 Friend.txt 檔案。");
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("發生錯誤: " + ex.Message);
+            }
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // 關閉表單。
+            Close();
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_11_19\115_1_C_Sharp_Tutorial-main (1)\115_1_C_Sharp_Tutorial-main\Chapter 05\Tutorial 5-5\Friend File\Friend File\Form1.cs>
+    File: `...C_Sharp_Tutorial-main (1)/115_1_C_Sharp_Tutorial-main/Chapter 05/Tutorial 5-5/Friend File/Friend File/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using System.IO;
+
+namespace Friend_File
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void writeNameButton_Click(object sender, EventArgs e)
+        {
+            // 這裡是寫入名字的按鈕點擊事件處理程式
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // 關閉表單
+            this.Close();
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_11_19\115_1_C_Sharp_Tutorial-main (1)\115_1_C_Sharp_Tutorial-main\Chapter 05\Tutorial 5-5\Friend File\Friend File\Form1.cs>
+    File: `...C_Sharp_Tutorial-main (1)/115_1_C_Sharp_Tutorial-main/Chapter 05/Tutorial 5-5/Friend File/Friend File/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using System.IO;
+
+namespace Friend_File
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void writeNameButton_Click(object sender, EventArgs e)
+        {
+            // 這裡是寫入名字的按鈕點擊事件處理程式
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // 關閉表單
+            this.Close();
+        }
+    }
+}
+
+```
+</match>
