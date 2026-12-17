@@ -1,0 +1,5 @@
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_10\Tutorial 6-2\Cards\Cards\obj\x86\Debug\Cards.csproj.AssemblyReference.cache
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_10\Tutorial 6-2\Cards\Cards\obj\x86\Debug\Cards.Form1.resources
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_10\Tutorial 6-2\Cards\Cards\obj\x86\Debug\Cards.Properties.Resources.resources
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_10\Tutorial 6-2\Cards\Cards\obj\x86\Debug\Cards.csproj.GenerateResource.cache
+C:\Users\m303\Desktop\115_1_C_Sharp\115_12_10\Tutorial 6-2\Cards\Cards\obj\x86\Debug\Cards.csproj.CoreCompileInputs.cache

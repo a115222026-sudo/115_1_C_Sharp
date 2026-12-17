@@ -1,0 +1,505 @@
+﻿19 matches found: 
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\README.md>
+    File: `README.md`
+```markdown
+# 115_1_C_Sharp
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\README.md>
+    File: `README.md`
+```markdown
+# 115_1_C_Sharp
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_11_19\115_1_C_Sharp_Tutorial-main (1)\115_1_C_Sharp_Tutorial-main\Chapter 05\Tutorial 5-6\South America\South America\Properties\AssemblyInfo.cs>
+    File: `...torial-main (1)/115_1_C_Sharp_Tutorial-main/Chapter 05/Tutorial 5-6/South America/South America/Properties/AssemblyInfo.cs`
+```c#
+/*...*/using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+// General Information about an assembly is controlled through the following 
+// set of attributes. Change these attribute values to modify the information
+// associated with an assembly.
+[assembly: AssemblyTitle("South America")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("Toshiba")]
+[assembly: AssemblyProduct("South America")]
+[assembly: AssemblyCopyright("Copyright © Toshiba 2010")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+
+// Setting ComVisible to false makes the types in this assembly not visible 
+// to COM components.  If you need to access a type in this assembly from 
+// COM, set the ComVisible attribute to true on that type.
+[assembly: ComVisible(false)]
+
+// The following GUID is for the ID of the typelib if this project is exposed to COM
+[assembly: Guid("a897ea1e-46df-40c3-b1e7-8655c0da8ee2")]
+/*...*/
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_11_19\115_1_C_Sharp_Tutorial-main (1)\115_1_C_Sharp_Tutorial-main\Chapter 05\Tutorial 5-6\South America\South America\Properties\AssemblyInfo.cs>
+    File: `...torial-main (1)/115_1_C_Sharp_Tutorial-main/Chapter 05/Tutorial 5-6/South America/South America/Properties/AssemblyInfo.cs`
+```c#
+/*...*/using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+// General Information about an assembly is controlled through the following 
+// set of attributes. Change these attribute values to modify the information
+// associated with an assembly.
+[assembly: AssemblyTitle("South America")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("Toshiba")]
+[assembly: AssemblyProduct("South America")]
+[assembly: AssemblyCopyright("Copyright © Toshiba 2010")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+
+// Setting ComVisible to false makes the types in this assembly not visible 
+// to COM components.  If you need to access a type in this assembly from 
+// COM, set the ComVisible attribute to true on that type.
+[assembly: ComVisible(false)]
+
+// The following GUID is for the ID of the typelib if this project is exposed to COM
+[assembly: Guid("a897ea1e-46df-40c3-b1e7-8655c0da8ee2")]
+/*...*/
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\115_1_C_Sharp_Tutorial-main\Chapter 05\Tutorial 5-6\South America\South America\Properties\AssemblyInfo.cs>
+    File: `...harp_Tutorial-main/115_1_C_Sharp_Tutorial-main/Chapter 05/Tutorial 5-6/South America/South America/Properties/AssemblyInfo.cs`
+```c#
+/*...*/using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+// General Information about an assembly is controlled through the following 
+// set of attributes. Change these attribute values to modify the information
+// associated with an assembly.
+[assembly: AssemblyTitle("South America")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("Toshiba")]
+[assembly: AssemblyProduct("South America")]
+[assembly: AssemblyCopyright("Copyright © Toshiba 2010")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+
+// Setting ComVisible to false makes the types in this assembly not visible 
+// to COM components.  If you need to access a type in this assembly from 
+// COM, set the ComVisible attribute to true on that type.
+[assembly: ComVisible(false)]
+
+// The following GUID is for the ID of the typelib if this project is exposed to COM
+[assembly: Guid("a897ea1e-46df-40c3-b1e7-8655c0da8ee2")]
+/*...*/
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_11_19\115_1_C_Sharp_Tutorial-main (1)\115_1_C_Sharp_Tutorial-main\練習題\校園器材借用費試算\實作題說明.md>
+    // Lines 4 to 9
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_11_19\115_1_C_Sharp_Tutorial-main (1)\115_1_C_Sharp_Tutorial-main\練習題\校園器材借用費試算\實作題說明.md>
+    // Lines 44 to 46
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_11_26\Chapter 05\Tutorial 5-6\South America\South America\Properties\AssemblyInfo.cs>
+    File: `115_11_26/Chapter 05/Tutorial 5-6/South America/South America/Properties/AssemblyInfo.cs`
+```c#
+/*...*/using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+// General Information about an assembly is controlled through the following 
+// set of attributes. Change these attribute values to modify the information
+// associated with an assembly.
+[assembly: AssemblyTitle("South America")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("Toshiba")]
+[assembly: AssemblyProduct("South America")]
+[assembly: AssemblyCopyright("Copyright © Toshiba 2010")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+
+// Setting ComVisible to false makes the types in this assembly not visible 
+// to COM components.  If you need to access a type in this assembly from 
+// COM, set the ComVisible attribute to true on that type.
+[assembly: ComVisible(false)]
+
+// The following GUID is for the ID of the typelib if this project is exposed to COM
+[assembly: Guid("a897ea1e-46df-40c3-b1e7-8655c0da8ee2")]
+
+// Version information for an assembly consists of the following four values:
+/*...*/
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_08\Chap3\Tutorial 3-5\Change Counter\Change Counter\Properties\AssemblyInfo.cs>
+    File: `115_10_08/Chap3/Tutorial 3-5/Change Counter/Change Counter/Properties/AssemblyInfo.cs`
+```c#
+/*...*/using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+// General Information about an assembly is controlled through the following 
+// set of attributes. Change these attribute values to modify the information
+// associated with an assembly.
+[assembly: AssemblyTitle("Change Counter")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("Microsoft")]
+[assembly: AssemblyProduct("Change Counter")]
+[assembly: AssemblyCopyright("Copyright © Microsoft 2010")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+
+// Setting ComVisible to false makes the types in this assembly not visible 
+// to COM components.  If you need to access a type in this assembly from 
+// COM, set the ComVisible attribute to true on that type.
+[assembly: ComVisible(false)]
+
+// The following GUID is for the ID of the typelib if this project is exposed to COM
+[assembly: Guid("78cf77f6-c93a-4e70-a485-cfa8b94d5b22")]
+
+// Version information for an assembly consists of the following four values:
+//
+/*...*/
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_08\Chap3\Tutorial 3-5\Change Counter\Change Counter\Properties\AssemblyInfo.cs>
+    File: `115_10_08/Chap3/Tutorial 3-5/Change Counter/Change Counter/Properties/AssemblyInfo.cs`
+```c#
+/*...*/using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+// General Information about an assembly is controlled through the following 
+// set of attributes. Change these attribute values to modify the information
+// associated with an assembly.
+[assembly: AssemblyTitle("Change Counter")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("Microsoft")]
+[assembly: AssemblyProduct("Change Counter")]
+[assembly: AssemblyCopyright("Copyright © Microsoft 2010")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+
+// Setting ComVisible to false makes the types in this assembly not visible 
+// to COM components.  If you need to access a type in this assembly from 
+// COM, set the ComVisible attribute to true on that type.
+[assembly: ComVisible(false)]
+
+// The following GUID is for the ID of the typelib if this project is exposed to COM
+[assembly: Guid("78cf77f6-c93a-4e70-a485-cfa8b94d5b22")]
+
+// Version information for an assembly consists of the following four values:
+//
+/*...*/
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_08\Chap3\Tutorial 3-5\Change Counter\Change Counter\obj\x86\Debug\Change Counter.csproj.FileListAbsolute.txt>
+    // Lines 16 to 20
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_11_19\115_1_C_Sharp_Tutorial-main (1)\115_1_C_Sharp_Tutorial-main\練習題\校園器材借用費試算\EquipmentRental\RentalForm.cs>
+    // Lines 24 to 32
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_08\Chap3\Tutorial 3-3\Sale Price Calculator\Sale Price Calculator\Properties\AssemblyInfo.cs>
+    // Lines 25 to 36
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_08\Chap3\Tutorial 3-5\Change Counter\Change Counter\Form1.cs>
+    File: `115_10_08/Chap3/Tutorial 3-5/Change Counter/Change Counter/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Change_Counter
+{
+    public partial class Form1 : Form
+    {
+        
+
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void fiveCentsPictureBox_Click(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void tenCentsPictureBox_Click(object sender, EventArgs e)
+        {
+           
+        }
+
+        private void twentyFiveCentsPictureBox_Click(object sender, EventArgs e)
+        {
+           
+        }
+
+        private void fiftyCentsPictureBox_Click(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // Close the form.
+            this.Close();
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_08\Chap3\Tutorial 3-5\Change Counter\Change Counter\Form1.cs>
+    File: `115_10_08/Chap3/Tutorial 3-5/Change Counter/Change Counter/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Change_Counter
+{
+    public partial class Form1 : Form
+    {
+        
+
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void fiveCentsPictureBox_Click(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void tenCentsPictureBox_Click(object sender, EventArgs e)
+        {
+           
+        }
+
+        private void twentyFiveCentsPictureBox_Click(object sender, EventArgs e)
+        {
+           
+        }
+
+        private void fiftyCentsPictureBox_Click(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // Close the form.
+            this.Close();
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_08\Tutorial2_5\Tutorial2_5\Form1.cs>
+    File: `115_10_08/Tutorial2_5/Tutorial2_5/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Tutorial2_5
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            cardBackPictureBox.Visible = true;
+            cardFacePictureBox.Visible =false;
+        }
+
+        private void cardFacePictureBox_Click(object sender, EventArgs e)
+        {
+            cardBackPictureBox.Visible = false;
+            cardFacePictureBox.Visible =true;
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\115_1_C_Sharp_Tutorial-main\Chapter3\Tutorial 3-5\Change Counter\Change Counter\Form1.cs>
+    File: `...5_1_C_Sharp_Tutorial-main/115_1_C_Sharp_Tutorial-main/Chapter3/Tutorial 3-5/Change Counter/Change Counter/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Change_Counter
+{
+    public partial class Form1 : Form
+    {
+        
+
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void fiveCentsPictureBox_Click(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void tenCentsPictureBox_Click(object sender, EventArgs e)
+        {
+           
+        }
+
+        private void twentyFiveCentsPictureBox_Click(object sender, EventArgs e)
+        {
+           
+        }
+
+        private void fiftyCentsPictureBox_Click(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // Close the form.
+            this.Close();
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_11_19\115_1_C_Sharp_Tutorial-main (1)\115_1_C_Sharp_Tutorial-main\Chapter3\Tutorial 3-5\Change Counter\Change Counter\Form1.cs>
+    File: `...1_C_Sharp_Tutorial-main (1)/115_1_C_Sharp_Tutorial-main/Chapter3/Tutorial 3-5/Change Counter/Change Counter/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Change_Counter
+{
+    public partial class Form1 : Form
+    {
+        
+
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void fiveCentsPictureBox_Click(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void tenCentsPictureBox_Click(object sender, EventArgs e)
+        {
+           
+        }
+
+        private void twentyFiveCentsPictureBox_Click(object sender, EventArgs e)
+        {
+           
+        }
+
+        private void fiftyCentsPictureBox_Click(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // Close the form.
+            this.Close();
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_08\Tutorial2_4\Tutorial2_4\Form1.cs>
+    File: `115_10_08/Tutorial2_4/Tutorial2_4/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Tutorial2_4
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void finlandPictureBox_Click(object sender, EventArgs e)
+        {
+            councry.Text = "芬蘭";
+        }
+
+        private void francePictureBox_Click(object sender, EventArgs e)
+        {
+            councry.Text = "法國";
+        }
+
+        private void germanyPictureBox_Click(object sender, EventArgs e)
+        {
+            councry.Text = "德國";
+        }
+    }
+}
+
+```
+</match>
